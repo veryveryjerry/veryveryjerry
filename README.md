@@ -2,5 +2,5 @@
 - 👀 I’m interested in VR/GAME DEV/ML and Fullstack
 - 🌱 I’m currently learning Fullstack
 - 💞️ I’m looking to collaborate on VR and ML projects
-- 📫 Reach me @jeremyjoe@karunya.edu.in
+- 📫 Reach me @jeremyjoethomas04@gmail.com
 - ⚡ Fun fact: I bake a mean brownie
