@@ -1,6 +1,5 @@
-- 👋 Hi, I’m @veryveryjerry
-- 👀 I’m interested in VR/GAME DEV/ML and Fullstack
-- 🌱 I’m currently learning Fullstack
-- 💞️ I’m looking to collaborate on VR and ML projects
+- 👋 Hi, I’m Jeremy
+- 👀 I’m interested in AI/ML and Fullstack Dev
+- 🌱 I’m currently learning Forward deployed engineering
+- 💞️ I’m looking to collaborate on VR and medical ML projects
 - 📫 Reach me @jeremyjoethomas04@gmail.com
-- ⚡ Fun fact: I bake a mean brownie
